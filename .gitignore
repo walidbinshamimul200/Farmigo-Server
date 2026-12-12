@@ -26,15 +26,12 @@ test/
 .eslintcache
 
 # dotenv environment variable files
-.env
-.env.test
-.env.production
 
 # IDE specific
-.vscode/
 .idea/
 
 # OS specific
 .DS_Store
 Thumbs.db
 .vercel
+config.bat
